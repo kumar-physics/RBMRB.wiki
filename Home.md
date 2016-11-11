@@ -56,4 +56,4 @@ Now user can use his/her own plotting function to visualize HSQC spectrum
 1H-15N HSQC spectrum can be simulated directly from BMRB database 
 
     spectrum1<-simulate_n15hsqc(c(17074,17076,17077))
-More information is available in help pages
+More information is available in help [pages](https://github.com/kumar-physics/RBMRB/blob/master/man/RBMRB.html?raw=true)
